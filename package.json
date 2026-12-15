@@ -1,0 +1,9 @@
+{
+  "name": "git-workflow-project",
+  "version": "1.0.0",
+  "description": "A project demonstrating Git version control",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
